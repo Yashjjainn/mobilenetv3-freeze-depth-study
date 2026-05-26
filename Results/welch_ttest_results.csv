@@ -1,0 +1,13 @@
+dataset,config_A,config_B,mean_diff,t_statistic,p_value,significant,practical_sig
+CIFAR10,C0 (0%),C1 (25%),0.047,0.4282,0.6963,No,No
+CIFAR10,C1 (25%),C2 (50%),0.103,0.6965,0.5256,No,No
+CIFAR10,C2 (50%),C3 (75%),0.443,2.183,0.1039,No,No
+CIFAR10,C3 (75%),C4 (100%),4.74,26.3514,0.0003,Yes *,Yes
+Food101,C0 (0%),C1 (25%),-0.117,-0.1934,0.8606,No,No
+Food101,C1 (25%),C2 (50%),-0.367,-0.6102,0.591,No,No
+Food101,C2 (50%),C3 (75%),0.5,1.9127,0.1391,No,No
+Food101,C3 (75%),C4 (100%),2.333,13.7946,0.0005,Yes *,Yes
+PlantVillage,C0 (0%),C1 (25%),0.025,3.0237,0.0401,Yes *,No
+PlantVillage,C1 (25%),C2 (50%),-0.055,-1.4675,0.2753,No,No
+PlantVillage,C2 (50%),C3 (75%),0.064,1.4081,0.2389,No,No
+PlantVillage,C3 (75%),C4 (100%),1.55,33.5914,0.0,Yes *,Yes
